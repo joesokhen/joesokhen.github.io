@@ -13,4 +13,4 @@ To preview it locally, serve the repository folder with a basic web server and o
 
 The site is published through GitHub Pages from the `main` branch. My real `.env` file and original CV documents are kept private and are not committed.
 
-The public CV uses the one-page v3 Software Engineer / Full-Stack version, with military experience and the phone number omitted. The email address remains public. Its editable portfolio copy is `cv/Joe_Al_Sokhen_CV_Portfolio.docx`, inside the ignored `cv/` folder; the main v3 CV collection is unchanged. The portfolio also links to `l2ita.com` as “Additional apps.”
+The public CV is my two-page Full-Stack CV, exported from Filit (filit.l2ita.com) with the phone number omitted. The email address remains public. The portfolio also links to `l2ita.com` as “Additional apps.”
