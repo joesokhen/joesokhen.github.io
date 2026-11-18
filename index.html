@@ -142,7 +142,7 @@
           <p class="section-index">01 / Selected work</p>
           <div>
             <h2 id="projects-title">Selected engineering projects.</h2>
-            <p>Five projects selected for engineering depth, defensible outcomes, and relevance to full-stack, backend, fintech, mobile, and applied AI roles.</p>
+            <p>Two apps on the App Store, a live CV editor, on-device AI and the backend systems behind them. The first six are the projects on my CV; the last three are earlier work.</p>
           </div>
         </div>
 
@@ -150,40 +150,40 @@
           <div class="project-intro">
             <div class="project-meta">
               <span class="project-number">01</span>
-              <span class="project-type">Graduation project</span>
+              <span class="project-type">On the App Store</span>
             </div>
-            <h3>ForenSight</h3>
-            <p class="project-subtitle">AI-powered bloodstain pattern analysis</p>
-            <p class="project-lede">A portable forensic decision-support application that classifies bloodstain images locally, without uploading evidence to a remote service.</p>
-            <ul class="tag-list" aria-label="ForenSight technologies">
-              <li>Flutter</li><li>Dart</li><li>TensorFlow Lite</li><li>Vertex AI</li><li>Python</li>
+            <h3>Releviqa</h3>
+            <p class="project-subtitle">Photo search app for iPhone and iPad</p>
+            <p class="project-lede">Built an on-device photo organizer that searches by subject and by text inside photos (OCR), groups similar and duplicate photos for cleanup, and finds photos taken near a chosen photo within a set radius. Text saved from a screenshot stays as a note after the screenshot is deleted.</p>
+            <ul class="tag-list" aria-label="Releviqa technologies">
+              <li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>PhotoKit</li><li>Vision</li><li>SQLite</li>
             </ul>
+            <p class="project-link"><a href="https://apps.apple.com/app/releviqa/id6813895737" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
           </div>
           <div class="project-detail">
             <div class="metric-grid">
-              <div><strong>96.65%</strong><span>precision on unseen test data</span></div>
-              <div><strong>0.933</strong><span>Macro F1 score</span></div>
-              <div><strong>7</strong><span>supported subclasses</span></div>
+              <div><strong>43 ms</strong><span>search on 100,000 photos, from 570 ms</span></div>
+              <div><strong>163 ms</strong><span>launch data load, from 412 ms</span></div>
+              <div><strong>707</strong><span>blank cells in fast scrolling, from 3,853</span></div>
             </div>
             <dl class="project-notes">
               <div>
-                <dt>Technical approach</dt>
-                <dd>Bundled versioned TFLite models, runtime tensor inspection, device-local preprocessing, and per-class confidence thresholds.</dd>
+                <dt>Performance</dt>
+                <dd>Sped up large libraries in version 1.0.2. On a 100,000-photo benchmark, search fell from about 570 ms to 43 ms and the launch data load from 412 ms to 163 ms. On an iPhone 15 Pro Max, grid cells left blank during fast scrolling fell from 3,853 to 707.</dd>
               </div>
               <div>
-                <dt>Engineering challenge</dt>
-                <dd>Balancing fast offline inference with conservative handling of uncertain results. Low-confidence output is flagged for review rather than forced into a class.</dd>
+                <dt>How</dt>
+                <dd>On-demand thumbnail loading and reuse, image caching in the photo viewer, and background scans paced to keep the phone cool. Photo work runs off the main thread with Swift concurrency, and scans only check photos that changed.</dd>
               </div>
               <div>
-                <dt>Collaboration</dt>
-                <dd>Developed the graduation project in close collaboration with the forensics department.</dd>
+                <dt>Privacy</dt>
+                <dd>No account and no uploads: all photo analysis runs on the device.</dd>
               </div>
               <div>
-                <dt>Result</dt>
-                <dd>Sub-second inference on device with top predictions, confidence context, and no image upload dependency.</dd>
+                <dt>Devices</dt>
+                <dd>iPhone, iPad and the folding iPhone Duo.</dd>
               </div>
             </dl>
-            <p class="safety-note">Decision-support and educational use only; not a substitute for qualified forensic analysis.</p>
           </div>
         </article>
 
@@ -191,34 +191,141 @@
           <article class="project project-card">
             <div class="project-meta">
               <span class="project-number">02</span>
-              <span class="project-type">Independent project</span>
+              <span class="project-type">On the App Store</span>
             </div>
-            <h3>WoCheck</h3>
-            <p class="project-subtitle">Healthcare networking and consultation platform</p>
-            <p>A multi-component mobile product for professional discovery, consultation requests, and protected real-time conversations.</p>
-            <ul class="tag-list" aria-label="WoCheck technologies">
-              <li>React Native</li><li>Django REST</li><li>PostgreSQL</li><li>WebSockets</li><li>Redis</li>
+            <h3>Ntly</h3>
+            <p class="project-subtitle">Encrypted notes app for iOS, Android and web</p>
+            <p>Built a rich-text editor with text styling, checklists, code blocks and undo, plus photo and file attachments with crop and rotate. The layout adapts to iPad and the folding iPhone Duo, where an open note moves beside the list when the phone unfolds.</p>
+            <ul class="tag-list" aria-label="Ntly technologies">
+              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>SQLCipher</li>
             </ul>
             <dl class="project-notes">
               <div>
-                <dt>Architecture</dt>
-                <dd>Django REST APIs, PostgreSQL, Channels/WebSockets, Redis, Celery, and an Expo mobile client.</dd>
+                <dt>Encryption</dt>
+                <dd>Encrypted every note on the device with SQLCipher on phones and AES-256-GCM in the browser, using keys derived from the password with Argon2id. Backup and sync go through the user's own iCloud Drive or Google Drive.</dd>
+              </div>
+              <div>
+                <dt>No account</dt>
+                <dd>Notes never go to a server I run. A 12-word recovery phrase gets them back if the password is lost.</dd>
+              </div>
+              <div>
+                <dt>One codebase</dt>
+                <dd>On the App Store, on the web at ntly.l2ita.com and as an Android download. I cut the web bundle by 28%.</dd>
+              </div>
+            </dl>
+            <p class="project-link"><a href="https://apps.apple.com/app/ntly/id6820168010" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
+          </article>
+
+          <article class="project project-card">
+            <div class="project-meta">
+              <span class="project-number">03</span>
+              <span class="project-type">Personal project</span>
+            </div>
+            <h3>WoCheck</h3>
+            <p class="project-subtitle">Healthcare networking and consultation platform</p>
+            <p>Built consultation-request and chat interfaces backed by Django APIs, with real-time text and image messaging and delivery/read states.</p>
+            <ul class="tag-list" aria-label="WoCheck technologies">
+              <li>React Native</li><li>Expo</li><li>Django REST</li><li>PostgreSQL</li><li>Redis</li>
+            </ul>
+            <dl class="project-notes">
+              <div>
+                <dt>Real time</dt>
+                <dd>Implemented consultation status rules and participant permissions, with authenticated real-time notifications over WebSockets using Django Channels and Redis.</dd>
               </div>
               <div>
                 <dt>Hard part</dt>
                 <dd>Keeping consultation state transitions, chat permissions, message order, and delivery/read states consistent across clients and backend events.</dd>
               </div>
               <div>
-                <dt>Implemented</dt>
-                <dd>Protected chat, image uploads, tested status guardrails, wound-image assistance, voice transcription, and local symptom support.</dd>
+                <dt>AI features</dt>
+                <dd>Integrated a TensorFlow/Keras wound-image classifier into a Django API, and added speech transcription and translation to English with OpenAI Whisper, behind the same authenticated API.</dd>
               </div>
             </dl>
             <p class="safety-note">AI features provide assistance only and do not make medical diagnoses.</p>
           </article>
 
+          <article class="project project-card">
+            <div class="project-meta">
+              <span class="project-number">04</span>
+              <span class="project-type">University capstone, team project</span>
+            </div>
+            <h3>ForenSight</h3>
+            <p class="project-subtitle">Bloodstain pattern classification app</p>
+            <p>Built with the university's forensic department as a decision-support tool. The machine learning model reached 96.65% precision and a 0.933 macro F1 score on unseen test data across 7 subclasses.</p>
+            <ul class="tag-list" aria-label="ForenSight technologies">
+              <li>Flutter</li><li>Dart</li><li>TensorFlow Lite</li><li>Vertex AI AutoML</li><li>Python</li>
+            </ul>
+            <dl class="project-notes">
+              <div>
+                <dt>My part</dt>
+                <dd>Co-developed camera capture and gallery selection connected to on-device classification, with ranked predictions and low-confidence results flagged for review.</dd>
+              </div>
+              <div>
+                <dt>Approach</dt>
+                <dd>Bundled versioned TFLite models, runtime tensor inspection, device-local preprocessing, and per-class confidence thresholds.</dd>
+              </div>
+              <div>
+                <dt>Result</dt>
+                <dd>Inference in under a second on the device, with no image upload.</dd>
+              </div>
+            </dl>
+            <p class="safety-note">Decision-support and educational use only; not a substitute for qualified forensic analysis.</p>
+          </article>
+
+          <article class="project project-card">
+            <div class="project-meta">
+              <span class="project-number">05</span>
+              <span class="project-type">Personal project, in development</span>
+            </div>
+            <h3>Copain</h3>
+            <p class="project-subtitle">Private personal assistant for iPhone</p>
+            <p>Built the working core of an app that keeps notes, tasks, calendar and money on one screen and answers as the user types, for example a calendar clash or whether a purchase fits the budget. It runs fully on the device, with no cloud.</p>
+            <ul class="tag-list" aria-label="Copain technologies">
+              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>SQLite</li><li>EmbeddingGemma</li><li>PyTorch</li>
+            </ul>
+            <dl class="project-notes">
+              <div>
+                <dt>Fine-tuning</dt>
+                <dd>Fine-tuned Google's EmbeddingGemma on-device model to read mixed English, French and Arabic typing. Intent accuracy on 1,693 held-out lines rose from 37.9% to 87.4%, and from 14% to 75% for Lebanese Arabic written in Latin letters.</dd>
+              </div>
+              <div>
+                <dt>Evaluation</dt>
+                <dd>Built the evaluation around the app's own decisions, with held-out test sets per language and a check for training lines that leak into them.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="project project-card">
+            <div class="project-meta">
+              <span class="project-number">06</span>
+              <span class="project-type">Live on the web</span>
+            </div>
+            <h3>Filit</h3>
+            <p class="project-subtitle">CV editor that builds a tailored CV per role</p>
+            <p>Built a web app where one CV is edited as a document, each line is tagged for the roles it fits, and each role's CV exports to Word or PDF in a single-column, ATS-friendly layout.</p>
+            <ul class="tag-list" aria-label="Filit technologies">
+              <li>C#</li><li>ASP.NET Core</li><li>EF Core</li><li>SQLite</li><li>React Native Web</li><li>TypeScript</li><li>AWS</li><li>Amazon SES</li>
+            </ul>
+            <dl class="project-notes">
+              <div>
+                <dt>PDF export</dt>
+                <dd>Wrote the PDF export directly in C#, embedding only the letters used with their Unicode values and tagging every line, so parsers read the text exactly and in order. Deployed on AWS EC2 with Nginx, HTTPS and Amazon SES for account emails.</dd>
+              </div>
+              <div>
+                <dt>Accounts and hosting</dt>
+                <dd>Sign-up with email confirmation and password reset, sent through Amazon SES. Runs on an AWS EC2 server behind Nginx with HTTPS, keeps a daily database backup, and checks each new release before switching to it, rolling back if it fails.</dd>
+              </div>
+              <div>
+                <dt>Import and sync</dt>
+                <dd>Imports an existing CV from Word, PDF or text, and saves each edit to the server, refusing to overwrite a newer change made on another device.</dd>
+              </div>
+            </dl>
+            <p class="project-link"><a href="https://filit.l2ita.com/" target="_blank" rel="noopener noreferrer">Open Filit</a></p>
+          </article>
+
           <article class="project project-card project-finance">
             <div class="project-meta">
-              <span class="project-number">03</span>
+              <span class="project-number">07</span>
               <span class="project-type">Independent project</span>
             </div>
             <h3>Personal Finance Tracker</h3>
@@ -238,20 +345,20 @@
               </div>
               <div>
                 <dt>Deployment</dt>
-                <dd>AWS EC2 with Ubuntu, Gunicorn, Nginx, systemd, HTTPS, Route 53, firewall rules, and restricted SSH access.</dd>
+                <dd>AWS EC2 with Ubuntu, Gunicorn, Nginx, systemd, HTTPS, Route 53, firewall rules, and restricted SSH access. Configured security headers and ran ZAP and Nikto scans.</dd>
               </div>
             </dl>
           </article>
 
           <article class="project project-card">
             <div class="project-meta">
-              <span class="project-number">04</span>
+              <span class="project-number">08</span>
               <span class="project-type">Independent project</span>
             </div>
-            <h3>l2ita</h3>
-            <p class="project-subtitle">Listings and auctions platform</p>
+            <h3>Listings and Auctions Platform</h3>
+            <p class="project-subtitle">Marketplace with fixed-price listings and auctions</p>
             <p>A marketplace covering fixed-price listings and auctions, with the backend rules needed to keep bidding and account flows dependable.</p>
-            <ul class="tag-list" aria-label="l2ita technologies">
+            <ul class="tag-list" aria-label="Listings and Auctions Platform technologies">
               <li>Django REST</li><li>React Native</li><li>JWT</li><li>Celery</li><li>WebSockets</li>
             </ul>
             <dl class="project-notes">
@@ -272,7 +379,7 @@
 
           <article class="project project-card">
             <div class="project-meta">
-              <span class="project-number">05</span>
+              <span class="project-number">09</span>
               <span class="project-type">Independent project</span>
             </div>
             <h3>Waidy</h3>

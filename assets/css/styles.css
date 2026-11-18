@@ -1277,3 +1277,17 @@ a {
     padding-block: 2rem;
   }
 }
+
+.project-link {
+  margin: 1.2rem 0 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.project-link a {
+  color: var(--blue-600);
+}
+
+.project-intro .project-link a {
+  color: var(--accent-dark);
+}
