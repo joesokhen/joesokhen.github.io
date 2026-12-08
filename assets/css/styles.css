@@ -8,14 +8,28 @@
   --label-width: 9rem;
 }
 
+/* Dark colours follow the system unless the visitor picked a theme. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #111111;
     --text: #ededed;
     --muted: #9a9a9a;
     --line: #2b2b2b;
     --focus: #6aa8ff;
   }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111111;
+  --text: #ededed;
+  --muted: #9a9a9a;
+  --line: #2b2b2b;
+  --focus: #6aa8ff;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
 }
 
 *,
@@ -356,6 +370,43 @@ details[open] > summary::before {
 
 .footer p {
   margin: 0;
+}
+
+/* Theme switcher: three icon buttons, the current one in full colour. */
+.theme-switch {
+  display: flex;
+  margin: 1rem 0 0 -0.875rem;
+}
+
+.theme-switch[hidden] {
+  display: none;
+}
+
+.theme-switch button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.theme-switch button:hover,
+.theme-switch button[aria-pressed="true"] {
+  color: var(--text);
+}
+
+.theme-switch svg {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 /* Phones: labels sit above their rows, dates under the text. */
