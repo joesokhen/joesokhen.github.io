@@ -232,13 +232,37 @@ details[open] > summary::before {
 
 /* Letter page. */
 
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.9375rem;
+}
+
+.button:hover {
+  border-color: var(--muted);
+  text-decoration: none;
+}
+
 .letter {
   margin-top: 4rem;
   max-width: 36rem;
 }
 
+.letter-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
 .letter h1 {
-  margin: 0 0 2rem;
+  margin: 0;
   font-size: inherit;
   font-weight: 500;
 }
@@ -290,7 +314,16 @@ details[open] > summary::before {
 }
 
 @media print {
-  details > .detail {
-    display: block;
+  .no-print {
+    display: none;
+  }
+
+  .page {
+    padding: 0;
+  }
+
+  .letter {
+    margin-top: 2rem;
+    max-width: none;
   }
 }
