@@ -239,6 +239,12 @@ details[open] > summary::before {
   font-weight: 450;
 }
 
+/* Rows with an icon wrap under their text, not under the icon. */
+.row:has(.icon) > :first-child {
+  padding-left: 1.625rem;
+  text-indent: -1.625rem;
+}
+
 .desc,
 .meta {
   color: var(--muted);
