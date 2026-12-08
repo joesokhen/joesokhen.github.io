@@ -99,7 +99,6 @@ summary:hover .name {
   height: 2.25rem;
   border-radius: 50%;
   object-fit: cover;
-  filter: grayscale(1);
 }
 
 .intro {
