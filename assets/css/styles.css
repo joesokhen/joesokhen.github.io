@@ -107,6 +107,35 @@ summary:hover .name {
   max-width: 34rem;
 }
 
+/* Headline figures: number above, label below, no boxes. */
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.figures li {
+  display: flex;
+  flex-direction: column;
+}
+
+.figures strong {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.figures span {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
 /* Sections: a label column and a list of one-line rows. */
 
 .section {
@@ -310,6 +339,10 @@ details[open] > summary::before {
 
   .row > summary {
     padding-right: 1.5rem;
+  }
+
+  .figures {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
