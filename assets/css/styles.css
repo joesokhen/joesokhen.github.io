@@ -371,6 +371,10 @@ details[open] > summary::before {
   font-size: 0.9375rem;
 }
 
+.footer p {
+  margin: 0;
+}
+
 /* Phones: labels sit above their rows, dates under the text. */
 
 @media (max-width: 40rem) {
