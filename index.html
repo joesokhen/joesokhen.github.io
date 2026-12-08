@@ -61,12 +61,6 @@
     <main id="main-content">
       <p class="intro">Software engineer in Beirut, building full-stack, mobile and applied AI software. Computer Science graduate with a full-stack internship, Python automation used across store branches and two apps on the App Store. Available immediately.</p>
 
-      <ul class="figures" aria-label="Highlights">
-        <li><strong>2</strong><span>apps on the App Store</span></li>
-        <li><strong>13×</strong><span>faster search on 100,000 photos</span></li>
-        <li><strong>87.4%</strong><span>intent accuracy, from 37.9%</span></li>
-        <li><strong>96.65%</strong><span>model precision, on device</span></li>
-      </ul>
 
       <section class="section" id="experience" aria-labelledby="work-title">
         <h2 id="work-title">Work</h2>
@@ -125,13 +119,8 @@
                 <summary><span><span class="name">Releviqa</span><span class="desc">, on-device photo search for iPhone and iPad</span></span><span class="meta">App Store</span></summary>
                 <div class="detail">
                   <p>An on-device photo organizer that searches by subject and by text inside photos (OCR), groups similar and duplicate photos for cleanup, and finds photos taken near a chosen photo within a set radius. Text saved from a screenshot stays as a note after the screenshot is deleted.</p>
-                  <ul class="figures figures-small" aria-label="Releviqa performance">
-                    <li><strong>43 ms</strong><span>search on 100,000 photos, from 570 ms</span></li>
-                    <li><strong>163 ms</strong><span>launch data load, from 412 ms</span></li>
-                    <li><strong>707</strong><span>blank cells in fast scrolling, from 3,853</span></li>
-                  </ul>
                   <dl class="facts">
-                    <div><dt>Performance</dt><dd>Sped up large libraries in version 1.0.2. The search and launch figures come from a 100,000-photo benchmark; the scrolling figure from an iPhone 15 Pro Max.</dd></div>
+                    <div><dt>Performance</dt><dd>Sped up large libraries in version 1.0.2. On a 100,000-photo benchmark, search fell from about 570 ms to 43 ms and the launch data load from 412 ms to 163 ms. On an iPhone 15 Pro Max, grid cells left blank during fast scrolling fell from 3,853 to 707.</dd></div>
                     <div><dt>How</dt><dd>On-demand thumbnail loading and reuse, image caching in the photo viewer, and background scans paced to keep the phone cool. Photo work runs off the main thread with Swift concurrency, and scans only check photos that changed.</dd></div>
                     <div><dt>Privacy</dt><dd>No account and no uploads: all photo analysis runs on the device.</dd></div>
                     <div><dt>Devices</dt><dd>iPhone, iPad and the folding iPhone Duo.</dd></div>
@@ -176,12 +165,8 @@
                 <summary><span><span class="name">Copain</span><span class="desc">, a private assistant that runs on the phone</span></span><span class="meta">In development</span></summary>
                 <div class="detail">
                   <p>The working core of an app that keeps notes, tasks, calendar and money on one screen and answers as the user types, for example a calendar clash or whether a purchase fits the budget. It runs fully on the device, with no cloud.</p>
-                  <ul class="figures figures-small" aria-label="Copain results">
-                    <li><strong>87.4%</strong><span>intent accuracy on 1,693 held-out lines, from 37.9%</span></li>
-                    <li><strong>75%</strong><span>for Lebanese Arabic in Latin letters, from 14%</span></li>
-                  </ul>
                   <dl class="facts">
-                    <div><dt>Fine-tuning</dt><dd>I fine-tuned Google's EmbeddingGemma on-device model to read mixed English, French and Arabic typing.</dd></div>
+                    <div><dt>Fine-tuning</dt><dd>I fine-tuned Google's EmbeddingGemma on-device model to read mixed English, French and Arabic typing. Intent accuracy on 1,693 held-out lines rose from 37.9% to 87.4%, and from 14% to 75% for Lebanese Arabic written in Latin letters.</dd></div>
                     <div><dt>Evaluation</dt><dd>Built around the app's own decisions, with held-out test sets per language and a check for training lines that leak into them.</dd></div>
                   </dl>
                   <p class="stack">React Native, Expo, TypeScript, SQLite, EmbeddingGemma, PyTorch</p>
@@ -192,12 +177,7 @@
               <details class="row">
                 <summary><span><span class="name">ForenSight</span><span class="desc">, bloodstain pattern classification</span></span><span class="meta">Capstone, team</span></summary>
                 <div class="detail">
-                  <p>Built with the university's forensic department as a decision-support tool.</p>
-                  <ul class="figures figures-small" aria-label="ForenSight results">
-                    <li><strong>96.65%</strong><span>precision on unseen test data</span></li>
-                    <li><strong>0.933</strong><span>macro F1 across 7 subclasses</span></li>
-                    <li><strong>&lt;1 s</strong><span>inference on the device</span></li>
-                  </ul>
+                  <p>Built with the university's forensic department as a decision-support tool. The machine learning model reached 96.65% precision and a 0.933 macro F1 score on unseen test data across 7 subclasses.</p>
                   <dl class="facts">
                     <div><dt>My part</dt><dd>Co-developed camera capture and gallery selection connected to on-device classification, with ranked predictions and low-confidence results flagged for review.</dd></div>
                     <div><dt>Approach</dt><dd>Bundled versioned TFLite models, runtime tensor inspection, device-local preprocessing and per-class confidence thresholds.</dd></div>
