@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102a43">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
   <meta name="description" content="Joe Al Sokhen is a Beirut-based software engineer and Computer Science graduate with two apps on the App Store, building full-stack, mobile and applied AI software with Python, C#, TypeScript, Swift, ASP.NET Core, Django and React Native.">
   <meta name="author" content="Joe Al Sokhen">
   <meta name="robots" content="index, follow">
@@ -52,568 +53,183 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="site-header" data-header>
-    <div class="shell header-inner">
-      <a class="wordmark" href="#top" aria-label="Joe Al Sokhen, home">JAS<span aria-hidden="true">.</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span class="sr-only">Open navigation</span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </button>
-      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#about">About</a>
-        <a href="#letter">Open letter</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div class="page">
+    <header class="masthead">
+      <h1>Joe Al Sokhen</h1>
+      <img class="portrait" src="assets/images/pp.jpeg" alt="Joe Al Sokhen" width="800" height="800">
+    </header>
 
-  <main id="main-content">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="shell hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Beirut, Lebanon / Computer Science graduate</p>
-          <div class="hero-identity">
-            <img class="hero-portrait" src="assets/images/pp.jpeg" alt="Joe Al Sokhen" width="800" height="800">
-            <h1 id="hero-title">Joe Al Sokhen</h1>
-          </div>
-          <p class="hero-role">Software Engineer | Full-Stack, Mobile and Applied AI</p>
-          <p class="hero-summary">
-            I'm a Computer Science graduate with a full-stack internship in React, TypeScript and ASP.NET Core, and Python automation used near-daily across several store branches. I've published two apps on the App Store, Releviqa and Ntly. Based in Beirut and available immediately.
-          </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button button-primary" href="assets/Joe_Al_Sokhen_CV.pdf" download>Download CV</a>
-            <a class="button button-secondary" href="#projects">View projects</a>
-          </div>
-          <div class="hero-links" aria-label="Professional profiles">
-            <a class="social-link" href="https://www.linkedin.com/in/joesokhen" target="_blank" rel="noopener noreferrer">
-              <span class="social-mark" aria-hidden="true">in</span>
-              <span>LinkedIn</span>
-            </a>
-            <a class="social-link" href="https://github.com/joesokhen" target="_blank" rel="noopener noreferrer">
-              <span class="social-mark" aria-hidden="true">GH</span>
-              <span>GitHub</span>
-            </a>
-            <a class="social-link" href="https://l2ita.com/" target="_blank" rel="noopener noreferrer">
-              <span class="social-mark" aria-hidden="true">L2</span>
-              <span>Additional apps</span>
-            </a>
-            <a class="social-link" href="mailto:joe.alsokhen@gmail.com">
-              <span class="social-mark" aria-hidden="true">@</span>
-              <span>Email</span>
-            </a>
-          </div>
-        </div>
+    <main id="main-content">
+      <p class="intro">Software engineer in Beirut. Full-stack, mobile and applied AI, with two apps on the App Store. Available immediately.</p>
 
-        <aside class="focus-card" aria-label="Current engineering focus">
-          <p class="focus-kicker">Engineering focus</p>
-          <h2>Backend systems that hold up beyond the happy path.</h2>
-          <ul class="focus-list">
-            <li>
-              <span>Core stack</span>
-              <strong>Python, C#, TypeScript, Swift, SQL</strong>
-            </li>
-            <li>
-              <span>Product range</span>
-              <strong>Web, APIs, iOS and Android, applied AI</strong>
-            </li>
-            <li>
-              <span>Open to</span>
-              <strong>Software engineering roles</strong>
-            </li>
-          </ul>
-        </aside>
-      </div>
-
-      <div class="shell proof-strip" aria-label="Portfolio highlights">
-        <div><strong>2</strong><span>Apps on the App Store</span></div>
-        <div><strong>87.4%</strong><span>Copain intent accuracy, from 37.9%</span></div>
-        <div><strong>96.65%</strong><span>ForenSight precision</span></div>
-        <div><strong>&lt;1 sec</strong><span>ForenSight on-device inference</span></div>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
-      <div class="shell">
-        <div class="section-heading">
-          <p class="section-index">01 / Selected work</p>
-          <div>
-            <h2 id="projects-title">Selected engineering projects.</h2>
-            <p>Two apps on the App Store, a live CV editor, on-device AI and the backend systems behind them. The first six are the projects on my CV; the last three are earlier work.</p>
-          </div>
-        </div>
-
-        <article class="project project-featured">
-          <div class="project-intro">
-            <div class="project-meta">
-              <span class="project-number">01</span>
-              <span class="project-type">On the App Store</span>
-            </div>
-            <h3>Releviqa</h3>
-            <p class="project-subtitle">Photo search app for iPhone and iPad</p>
-            <p class="project-lede">Built an on-device photo organizer that searches by subject and by text inside photos (OCR), groups similar and duplicate photos for cleanup, and finds photos taken near a chosen photo within a set radius. Text saved from a screenshot stays as a note after the screenshot is deleted.</p>
-            <ul class="tag-list" aria-label="Releviqa technologies">
-              <li>Swift</li><li>SwiftUI</li><li>UIKit</li><li>PhotoKit</li><li>Vision</li><li>SQLite</li>
-            </ul>
-            <p class="project-link"><a href="https://apps.apple.com/app/releviqa/id6813895737" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
-          </div>
-          <div class="project-detail">
-            <div class="metric-grid">
-              <div><strong>43 ms</strong><span>search on 100,000 photos, from 570 ms</span></div>
-              <div><strong>163 ms</strong><span>launch data load, from 412 ms</span></div>
-              <div><strong>707</strong><span>blank cells in fast scrolling, from 3,853</span></div>
-            </div>
-            <dl class="project-notes">
-              <div>
-                <dt>Performance</dt>
-                <dd>Sped up large libraries in version 1.0.2. On a 100,000-photo benchmark, search fell from about 570 ms to 43 ms and the launch data load from 412 ms to 163 ms. On an iPhone 15 Pro Max, grid cells left blank during fast scrolling fell from 3,853 to 707.</dd>
+      <section class="section" id="experience" aria-labelledby="work-title">
+        <h2 id="work-title">Work</h2>
+        <ul class="rows">
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Holcom Group</span><span class="desc">, Full-Stack Developer Intern</span></span><span class="meta">Jun – Jul 2025</span></summary>
+              <div class="detail">
+                <ul>
+                  <li>Built a field-operations app with React, Ionic and TypeScript on ASP.NET Core APIs, Entity Framework Core, JWT and SQL Server.</li>
+                  <li>Improved launch performance after the first delivery by profiling with Chrome DevTools, optimizing assets, memoizing React components and deferring work until needed.</li>
+                  <li>Cut API payloads to the fields each view needs, and implemented completed, on-hold and postponed task states across interface, API and database.</li>
+                  <li>Validated sign-in and CRUD workflows end to end, checking saved values in the database.</li>
+                </ul>
               </div>
-              <div>
-                <dt>How</dt>
-                <dd>On-demand thumbnail loading and reuse, image caching in the photo viewer, and background scans paced to keep the phone cool. Photo work runs off the main thread with Swift concurrency, and scans only check photos that changed.</dd>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Liban Fruits</span><span class="desc">, Operations Associate</span></span><span class="meta">Jul – Nov 2024</span></summary>
+              <div class="detail">
+                <ul>
+                  <li>On my own initiative, built Python and pandas automation for Toters and NOKNOK orders, cutting preparation time by an estimated 50 to 67%.</li>
+                  <li>Adopted for near-daily use across several branches, with unmatched items flagged for review.</li>
+                </ul>
               </div>
-              <div>
-                <dt>Privacy</dt>
-                <dd>No account and no uploads: all photo analysis runs on the device.</dd>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Lebanese Army</span><span class="desc">, Sergeant</span></span><span class="meta">2014 – 2024</span></summary>
+              <div class="detail">
+                <ul>
+                  <li>Recovered and examined digital data for internal technical inquiries, handled sensitive information in isolated environments and reported security issues.</li>
+                  <li>Maintained confidential records for 700+ active personnel and coordinated leave and internal communications.</li>
+                </ul>
               </div>
-              <div>
-                <dt>Devices</dt>
-                <dd>iPhone, iPad and the folding iPhone Duo.</dd>
-              </div>
-            </dl>
-          </div>
-        </article>
+            </details>
+          </li>
+        </ul>
+      </section>
 
-        <div class="project-grid">
-          <article class="project project-card">
-            <div class="project-meta">
-              <span class="project-number">02</span>
-              <span class="project-type">On the App Store</span>
-            </div>
-            <h3>Ntly</h3>
-            <p class="project-subtitle">Encrypted notes app for iOS, Android and web</p>
-            <p>Built a rich-text editor with text styling, checklists, code blocks and undo, plus photo and file attachments with crop and rotate. The layout adapts to iPad and the folding iPhone Duo, where an open note moves beside the list when the phone unfolds.</p>
-            <ul class="tag-list" aria-label="Ntly technologies">
-              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>SQLCipher</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>Encryption</dt>
-                <dd>Encrypted every note on the device with SQLCipher on phones and AES-256-GCM in the browser, using keys derived from the password with Argon2id. Backup and sync go through the user's own iCloud Drive or Google Drive.</dd>
+      <section class="section" id="projects" aria-labelledby="apps-title">
+        <h2 id="apps-title">Software</h2>
+        <ul class="rows">
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Releviqa</span><span class="desc">, on-device photo search for iPhone and iPad</span></span><span class="meta">App Store</span></summary>
+              <div class="detail">
+                <p>Searches photos by subject and by the text inside them, groups duplicates for cleanup and finds photos taken nearby. In version 1.0.2, search on 100,000 photos fell from 570 ms to 43 ms and launch data load from 412 ms to 163 ms. No account, no uploads.</p>
+                <p class="stack">Swift, SwiftUI, UIKit, PhotoKit, Vision, SQLite</p>
+                <p><a href="https://apps.apple.com/app/releviqa/id6813895737" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
               </div>
-              <div>
-                <dt>No account</dt>
-                <dd>Notes never go to a server I run. A 12-word recovery phrase gets them back if the password is lost.</dd>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Ntly</span><span class="desc">, encrypted notes for iOS, Android and web</span></span><span class="meta">App Store</span></summary>
+              <div class="detail">
+                <p>A rich-text editor with checklists, code blocks and attachments. Every note is encrypted on the device (SQLCipher on phones, AES-256-GCM in the browser, keys from Argon2id), and backups go to the user's own iCloud Drive or Google Drive. I cut the web bundle by 28%.</p>
+                <p class="stack">React Native, Expo, TypeScript, SQLCipher</p>
+                <p><a href="https://apps.apple.com/app/ntly/id6820168010" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
               </div>
-              <div>
-                <dt>One codebase</dt>
-                <dd>On the App Store, on the web at ntly.l2ita.com and as an Android download. I cut the web bundle by 28%.</dd>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Filit</span><span class="desc">, a CV editor that tailors a CV to each role</span></span><span class="meta">Live</span></summary>
+              <div class="detail">
+                <p>One CV edited as a document, each line tagged for the roles it fits, exported to Word or PDF. I wrote the PDF export directly in C# so parsers read every line in order. Runs on AWS EC2 behind Nginx, with email through Amazon SES and checked releases that roll back on failure.</p>
+                <p class="stack">C#, ASP.NET Core, EF Core, SQLite, React Native Web, TypeScript, AWS</p>
+                <p><a href="https://filit.l2ita.com/" target="_blank" rel="noopener noreferrer">Open Filit</a></p>
               </div>
-            </dl>
-            <p class="project-link"><a href="https://apps.apple.com/app/ntly/id6820168010" target="_blank" rel="noopener noreferrer">View on the App Store</a></p>
-          </article>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Copain</span><span class="desc">, a private assistant that runs on the phone</span></span><span class="meta">In progress</span></summary>
+              <div class="detail">
+                <p>Notes, tasks, calendar and money on one screen, answering as you type. I fine-tuned Google's EmbeddingGemma to read mixed English, French and Arabic: intent accuracy on 1,693 held-out lines rose from 37.9% to 87.4%.</p>
+                <p class="stack">React Native, Expo, TypeScript, SQLite, EmbeddingGemma, PyTorch</p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">ForenSight</span><span class="desc">, bloodstain pattern classification</span></span><span class="meta">Capstone</span></summary>
+              <div class="detail">
+                <p>A team project with the university's forensic department. The model reached 96.65% precision and a 0.933 macro F1 score on unseen data across 7 subclasses, with inference in under a second on the device. I co-developed capture and on-device classification, with low-confidence results flagged for review.</p>
+                <p class="stack">Flutter, Dart, TensorFlow Lite, Vertex AI AutoML, Python</p>
+                <p class="note">Decision support and education only, not a substitute for qualified forensic analysis.</p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">WoCheck</span><span class="desc">, healthcare consultation platform</span></span><span class="meta">Personal</span></summary>
+              <div class="detail">
+                <p>Consultation requests and real-time chat with delivery and read states over WebSockets, a wound-image classifier and Whisper transcription behind an authenticated Django API.</p>
+                <p class="stack">React Native, Expo, Django REST, PostgreSQL, Redis</p>
+                <p class="note">AI features assist only and do not make medical diagnoses.</p>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Earlier work</span><span class="desc">, finance tracker, auctions, symptom checker</span></span><span class="meta">Personal</span></summary>
+              <div class="detail">
+                <ul>
+                  <li><span class="name">Personal Finance Tracker</span>: recurring transactions where one occurrence can change without breaking its series. Django on AWS EC2 with Nginx and HTTPS, scanned with ZAP and Nikto.</li>
+                  <li><span class="name">Listings and Auctions</span>: fixed-price listings and bidding with JWT, rate limiting, Celery email flows and WebSocket notifications.</li>
+                  <li><span class="name">Waidy</span>: a local, bilingual symptom checker over about 1,000 structured conditions, with optional Ollama assistance. Informational only, not a medical device.</li>
+                </ul>
+              </div>
+            </details>
+          </li>
+        </ul>
+      </section>
 
-          <article class="project project-card">
-            <div class="project-meta">
-              <span class="project-number">03</span>
-              <span class="project-type">Personal project</span>
-            </div>
-            <h3>WoCheck</h3>
-            <p class="project-subtitle">Healthcare networking and consultation platform</p>
-            <p>Built consultation-request and chat interfaces backed by Django APIs, with real-time text and image messaging and delivery/read states.</p>
-            <ul class="tag-list" aria-label="WoCheck technologies">
-              <li>React Native</li><li>Expo</li><li>Django REST</li><li>PostgreSQL</li><li>Redis</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>Real time</dt>
-                <dd>Implemented consultation status rules and participant permissions, with authenticated real-time notifications over WebSockets using Django Channels and Redis.</dd>
+      <section class="section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ul class="rows">
+          <li class="row"><span><span class="name">AUST</span><span class="desc">, BS in Computer Science</span></span><span class="meta">2026</span></li>
+          <li class="row"><span><span class="name">HarvardX</span><span class="desc">, CS50W Web Programming</span></span><span class="meta">2024</span></li>
+          <li class="row"><span><span class="name">Microsoft</span><span class="desc">, IT Specialist in Python</span></span><span class="meta">2024</span></li>
+          <li class="row"><span><span class="name">Cisco</span><span class="desc">, Introduction to Cybersecurity</span></span><span class="meta">2024</span></li>
+          <li class="row"><span><span class="name">Cisco</span><span class="desc">, Operating Systems Basics</span></span><span class="meta">2024</span></li>
+        </ul>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Stack</h2>
+        <ul class="rows">
+          <li>
+            <details class="row">
+              <summary><span><span class="name">Python, C#, TypeScript, Swift, SQL</span></span><span class="meta"></span></summary>
+              <div class="detail">
+                <ul>
+                  <li>Backend: ASP.NET Core, EF Core, Django, Django REST, Channels, Celery, WebSockets, JWT</li>
+                  <li>Frontend and mobile: SwiftUI, UIKit, React Native, Expo, React, Ionic, Flutter</li>
+                  <li>Data: PostgreSQL, SQL Server, Oracle, SQLite, SQLCipher, Redis, pandas</li>
+                  <li>Applied AI: PyTorch, TensorFlow Lite, Vertex AI, Apple Vision, Whisper, Ollama</li>
+                  <li>Cloud and security: AWS EC2, Linux, Nginx, HTTPS, Route 53, AES-256-GCM, Argon2id</li>
+                  <li>Languages: Arabic (native), English (fluent), French (intermediate)</li>
+                </ul>
               </div>
-              <div>
-                <dt>Hard part</dt>
-                <dd>Keeping consultation state transitions, chat permissions, message order, and delivery/read states consistent across clients and backend events.</dd>
-              </div>
-              <div>
-                <dt>AI features</dt>
-                <dd>Integrated a TensorFlow/Keras wound-image classifier into a Django API, and added speech transcription and translation to English with OpenAI Whisper, behind the same authenticated API.</dd>
-              </div>
-            </dl>
-            <p class="safety-note">AI features provide assistance only and do not make medical diagnoses.</p>
-          </article>
+            </details>
+          </li>
+        </ul>
+      </section>
 
-          <article class="project project-card">
-            <div class="project-meta">
-              <span class="project-number">04</span>
-              <span class="project-type">University capstone, team project</span>
-            </div>
-            <h3>ForenSight</h3>
-            <p class="project-subtitle">Bloodstain pattern classification app</p>
-            <p>Built with the university's forensic department as a decision-support tool. The machine learning model reached 96.65% precision and a 0.933 macro F1 score on unseen test data across 7 subclasses.</p>
-            <ul class="tag-list" aria-label="ForenSight technologies">
-              <li>Flutter</li><li>Dart</li><li>TensorFlow Lite</li><li>Vertex AI AutoML</li><li>Python</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>My part</dt>
-                <dd>Co-developed camera capture and gallery selection connected to on-device classification, with ranked predictions and low-confidence results flagged for review.</dd>
-              </div>
-              <div>
-                <dt>Approach</dt>
-                <dd>Bundled versioned TFLite models, runtime tensor inspection, device-local preprocessing, and per-class confidence thresholds.</dd>
-              </div>
-              <div>
-                <dt>Result</dt>
-                <dd>Inference in under a second on the device, with no image upload.</dd>
-              </div>
-            </dl>
-            <p class="safety-note">Decision-support and educational use only; not a substitute for qualified forensic analysis.</p>
-          </article>
+      <section class="section" id="letter" aria-labelledby="writing-title">
+        <h2 id="writing-title">Writing</h2>
+        <ul class="rows">
+          <li class="row"><a href="letter.html"><span class="name">Open letter</span><span class="desc">, what I would bring to a software team</span></a><span class="meta"></span></li>
+        </ul>
+      </section>
 
-          <article class="project project-card">
-            <div class="project-meta">
-              <span class="project-number">05</span>
-              <span class="project-type">Personal project, in development</span>
-            </div>
-            <h3>Copain</h3>
-            <p class="project-subtitle">Private personal assistant for iPhone</p>
-            <p>Built the working core of an app that keeps notes, tasks, calendar and money on one screen and answers as the user types, for example a calendar clash or whether a purchase fits the budget. It runs fully on the device, with no cloud.</p>
-            <ul class="tag-list" aria-label="Copain technologies">
-              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>SQLite</li><li>EmbeddingGemma</li><li>PyTorch</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>Fine-tuning</dt>
-                <dd>Fine-tuned Google's EmbeddingGemma on-device model to read mixed English, French and Arabic typing. Intent accuracy on 1,693 held-out lines rose from 37.9% to 87.4%, and from 14% to 75% for Lebanese Arabic written in Latin letters.</dd>
-              </div>
-              <div>
-                <dt>Evaluation</dt>
-                <dd>Built the evaluation around the app's own decisions, with held-out test sets per language and a check for training lines that leak into them.</dd>
-              </div>
-            </dl>
-          </article>
-
-          <article class="project project-card">
-            <div class="project-meta">
-              <span class="project-number">06</span>
-              <span class="project-type">Live on the web</span>
-            </div>
-            <h3>Filit</h3>
-            <p class="project-subtitle">CV editor that builds a tailored CV per role</p>
-            <p>Built a web app where one CV is edited as a document, each line is tagged for the roles it fits, and each role's CV exports to Word or PDF in a single-column, ATS-friendly layout.</p>
-            <ul class="tag-list" aria-label="Filit technologies">
-              <li>C#</li><li>ASP.NET Core</li><li>EF Core</li><li>SQLite</li><li>React Native Web</li><li>TypeScript</li><li>AWS</li><li>Amazon SES</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>PDF export</dt>
-                <dd>Wrote the PDF export directly in C#, embedding only the letters used with their Unicode values and tagging every line, so parsers read the text exactly and in order. Deployed on AWS EC2 with Nginx, HTTPS and Amazon SES for account emails.</dd>
-              </div>
-              <div>
-                <dt>Accounts and hosting</dt>
-                <dd>Sign-up with email confirmation and password reset, sent through Amazon SES. Runs on an AWS EC2 server behind Nginx with HTTPS, keeps a daily database backup, and checks each new release before switching to it, rolling back if it fails.</dd>
-              </div>
-              <div>
-                <dt>Import and sync</dt>
-                <dd>Imports an existing CV from Word, PDF or text, and saves each edit to the server, refusing to overwrite a newer change made on another device.</dd>
-              </div>
-            </dl>
-            <p class="project-link"><a href="https://filit.l2ita.com/" target="_blank" rel="noopener noreferrer">Open Filit</a></p>
-          </article>
-
-          <article class="project project-card project-finance">
-            <div class="project-meta">
-              <span class="project-number">07</span>
-              <span class="project-type">Independent project</span>
-            </div>
-            <h3>Personal Finance Tracker</h3>
-            <p class="project-subtitle">Transaction-focused finance system</p>
-            <p>A finance application designed around the difficult parts of recurring records, data consistency, and production deployment.</p>
-            <ul class="tag-list" aria-label="Finance Tracker technologies">
-              <li>Django</li><li>Python</li><li>SQLite</li><li>AWS EC2</li><li>Nginx</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>Data model</dt>
-                <dd>Normalized transactions, budgets, custom categories, recurring groups, and generated occurrences.</dd>
-              </div>
-              <div>
-                <dt>Hard part</dt>
-                <dd>Supporting a single-occurrence change without corrupting its series, alongside one-item versus whole-series deletion.</dd>
-              </div>
-              <div>
-                <dt>Deployment</dt>
-                <dd>AWS EC2 with Ubuntu, Gunicorn, Nginx, systemd, HTTPS, Route 53, firewall rules, and restricted SSH access. Configured security headers and ran ZAP and Nikto scans.</dd>
-              </div>
-            </dl>
-          </article>
-
-          <article class="project project-card">
-            <div class="project-meta">
-              <span class="project-number">08</span>
-              <span class="project-type">Independent project</span>
-            </div>
-            <h3>Listings and Auctions Platform</h3>
-            <p class="project-subtitle">Marketplace with fixed-price listings and auctions</p>
-            <p>A marketplace covering fixed-price listings and auctions, with the backend rules needed to keep bidding and account flows dependable.</p>
-            <ul class="tag-list" aria-label="Listings and Auctions Platform technologies">
-              <li>Django REST</li><li>React Native</li><li>JWT</li><li>Celery</li><li>WebSockets</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>Implemented</dt>
-                <dd>Listings, bids, categories, comments, likes, watchlists, profiles, image uploads, filtering, and pagination.</dd>
-              </div>
-              <div>
-                <dt>Trust layer</dt>
-                <dd>JWT authentication, owner and verification-based access, bid validation, rate limiting, and hashed verification tokens.</dd>
-              </div>
-              <div>
-                <dt>Async work</dt>
-                <dd>Celery-powered verification email flows and WebSocket notifications backed by Redis.</dd>
-              </div>
-            </dl>
-          </article>
-
-          <article class="project project-card">
-            <div class="project-meta">
-              <span class="project-number">09</span>
-              <span class="project-type">Independent project</span>
-            </div>
-            <h3>Waidy</h3>
-            <p class="project-subtitle">Privacy-first local symptom checker</p>
-            <p>An explainable bilingual assessment flow that keeps structured reasoning and optional AI assistance local.</p>
-            <ul class="tag-list" aria-label="Waidy technologies">
-              <li>ASP.NET Core</li><li>EF Core</li><li>SQLite</li><li>Ollama</li><li>Razor</li>
-            </ul>
-            <dl class="project-notes">
-              <div>
-                <dt>Two paths</dt>
-                <dd>A curated SQLite-backed ontology and an optional local Ollama-assisted flow, activated only by the user.</dd>
-              </div>
-              <div>
-                <dt>Knowledge layer</dt>
-                <dd>Approximately 1,000 structured condition records, normalized symptom aliases, explanations, and translations.</dd>
-              </div>
-              <div>
-                <dt>Reasoning</dt>
-                <dd>Explainable scoring, coverage checks, follow-up question selection, red-flag handling, and English/Arabic workflows.</dd>
-              </div>
-            </dl>
-            <p class="safety-note">Informational decision support only; not a medical device or diagnostic service.</p>
-          </article>
-        </div>
-
-        <p class="projects-footnote">Repository links are shared only where a maintained public version is available. Additional code walkthroughs can be discussed during an interview.</p>
-      </div>
-    </section>
-
-    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
-      <div class="shell">
-        <div class="section-heading section-heading-light">
-          <p class="section-index">02 / Experience</p>
-          <div>
-            <h2 id="experience-title">Production context, real constraints.</h2>
-            <p>Experience in full-stack development, operational automation, data recovery and secure handling of sensitive information.</p>
-          </div>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date">
-              <span>Jun-Jul 2025</span>
-              <span>Beirut</span>
-            </div>
-            <div>
-              <p class="timeline-company">Holcom Group</p>
-              <h3>Full-Stack Developer Intern</h3>
-              <ul>
-                <li>Built a field-operations application with React, Ionic and TypeScript, backed by ASP.NET Core APIs, Entity Framework Core, JWT authentication and SQL Server.</li>
-                <li><strong>Improved launch performance after the first delivery</strong> by profiling loading with Chrome DevTools, optimizing assets, applying React memoization and deferring computations until needed.</li>
-                <li>Reduced API payloads to the fields needed by each view or action, avoiding unnecessary data transfer.</li>
-                <li><strong>Implemented and debugged completed, on-hold and postponed task states</strong> across the interface, API and database.</li>
-                <li>Refined web and mobile UI/UX, adapting layouts and interactions to each platform.</li>
-                <li>Validated sign-in and CRUD workflows end to end, inspecting database tables to confirm saved values and resolve interface/API discrepancies.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">
-              <span>Jul-Nov 2024</span>
-              <span>Beirut</span>
-            </div>
-            <div>
-              <p class="timeline-company">Liban Fruits</p>
-              <h3>Operations Associate</h3>
-              <ul>
-                <li>Took the initiative to build Python/pandas automation for Toters and NOKNOK orders, cutting order-preparation time by an <strong>estimated 50 to 67%</strong> compared with manual processing.</li>
-                <li>Prevented manual item-code and quantity entry mistakes through automated matching and conversion.</li>
-                <li><strong>Adopted for near-daily use across multiple branches,</strong> with unmatched order items flagged for review.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">
-              <span>Sep 2014-May 2024</span>
-              <span>Beirut</span>
-            </div>
-            <div>
-              <p class="timeline-company">Lebanese Army</p>
-              <h3>Sergeant | Data Recovery, Technical Support and Records Administration</h3>
-              <ul>
-                <li>Recovered and examined digital data for internal technical inquiries, handled sensitive information in isolated environments and reported security issues.</li>
-                <li>Maintained confidential records for 700+ active personnel and coordinated leave and internal communications.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-        <p class="confidentiality-note">Client data, internal screenshots, source code, and confidential operational details are intentionally excluded.</p>
-      </div>
-    </section>
-
-    <section class="section skills-section" id="skills" aria-labelledby="skills-title">
-      <div class="shell">
-        <div class="section-heading">
-          <p class="section-index">03 / Technical toolkit</p>
-          <div>
-            <h2 id="skills-title">Technical strengths.</h2>
-            <p>A practical stack for building reliable APIs, data-driven products, cross-platform applications, and applied AI features.</p>
-          </div>
-        </div>
-
-        <div class="skills-grid">
-          <article>
-            <span class="skill-number">01</span>
-            <h3>Backend &amp; APIs</h3>
-            <p>Python, C#, ASP.NET Core, Entity Framework Core, Razor, Django, Django REST Framework, Django Channels, REST APIs, JWT, Celery, WebSockets</p>
-          </article>
-          <article>
-            <span class="skill-number">02</span>
-            <h3>Frontend &amp; Mobile</h3>
-            <p>Swift, SwiftUI, UIKit, PhotoKit, React Native, Expo, Flutter, Dart, React, Ionic, Vite, Capacitor, TypeScript, JavaScript, HTML, CSS, App Store release and review</p>
-          </article>
-          <article>
-            <span class="skill-number">03</span>
-            <h3>Data &amp; Automation</h3>
-            <p>SQL, PostgreSQL, Microsoft SQL Server, Oracle Database, SQLite, SQLCipher, Redis, pandas, full-text search, relational modeling, normalization, ETL, validation, Python automation, reporting</p>
-          </article>
-          <article>
-            <span class="skill-number">04</span>
-            <h3>Applied AI</h3>
-            <p>PyTorch, NumPy, embedding model fine-tuning, model evaluation, TensorFlow, TensorFlow Lite, LiteRT, Vertex AI AutoML/Edge, Apple Vision (OCR), image classification, on-device inference, Whisper, Ollama, local LLM integration</p>
-          </article>
-          <article>
-            <span class="skill-number">05</span>
-            <h3>Cloud &amp; Security</h3>
-            <p>AWS EC2, Ubuntu Linux, Nginx, Gunicorn, systemd, HTTPS, Route 53, UFW, security headers, AES-256-GCM, Argon2id, CrowdStrike Falcon, production deployment and firewall configuration</p>
-          </article>
-          <article>
-            <span class="skill-number">06</span>
-            <h3>Languages &amp; Tools</h3>
-            <p>Java, C++; Git, Postman, Chrome DevTools, Xcode, Instruments, Android Studio, Visual Studio Code, Google Colab, Microsoft Excel. Arabic (native), English (fluent), French (intermediate).</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section about-section" id="about" aria-labelledby="about-title">
-      <div class="shell about-grid">
-        <div class="about-copy">
-          <p class="section-index">04 / About</p>
-          <h2 id="about-title">A nontraditional path, backed by deliberate work.</h2>
-          <p class="about-lead">After taking a nontraditional path into technology, I returned to university with a clear purpose, completed my Computer Science degree, and built practical experience across software engineering, automation, mobile development, and applied AI.</p>
-          <p>I care about the parts of software that create trust: predictable state transitions, validated data, clear failure paths, and tools that respect the context in which they are used.</p>
-
-          <div class="education-card">
-            <div>
-              <span>Education</span>
-              <strong>Bachelor of Science in Computer Science</strong>
-              <p>American University of Science and Technology (AUST), Beirut</p>
-            </div>
-            <time datetime="2026-06">June 2026</time>
-          </div>
-
-          <div class="certifications">
-            <h3>Certifications</h3>
-            <ul>
-              <li><span>CS50W: Web Programming with Python and JavaScript</span><time datetime="2024-10">HarvardX, 2024</time></li>
-              <li><span>Introduction to Cybersecurity</span><time datetime="2024-02">Cisco, 2024</time></li>
-              <li><span>Operating Systems Basics</span><time datetime="2024-02">Cisco, 2024</time></li>
-              <li><span>Information Technology Specialist in Python</span><time datetime="2024-01">Microsoft, 2024</time></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section cover-letter-section" id="letter" aria-labelledby="cover-letter-title">
-      <div class="shell cover-letter-grid">
-        <div>
-          <p class="section-index">Open letter</p>
-          <h2 id="cover-letter-title">What I would bring to a software team.</h2>
-        </div>
-        <div class="cover-letter-copy">
-          <p class="cover-letter-greeting">To prospective teams,</p>
-          <p>After nearly a decade in the Lebanese Army, where I recovered and examined digital data and handled sensitive information, I returned to university with a clear goal: to build a career in software engineering. I completed my Bachelor of Science in Computer Science, gained professional experience in full-stack development and operations, and built full-stack, mobile, automation, cloud, and applied AI projects.</p>
-          <p>At Holcom Group, I built a field-operations application using ASP.NET Core, React, Ionic, TypeScript, and SQL Server. I went beyond initial delivery to improve launch performance, reduce unnecessary API data transfer, refine web and mobile UI/UX, and validate saved data end to end. At Liban Fruits, I took the initiative to build Python/pandas order automation that cut preparation time by an estimated 50 to 67% and was adopted for near-daily use across multiple branches.</p>
-          <p>I have published two apps on the App Store: Releviqa, an on-device photo organizer, and Ntly, an encrypted notes app. I built Filit, a live CV editor that exports a tailored CV for each role, and I am building Copain, a private assistant that runs a fine-tuned embedding model fully on the phone. ForenSight, my graduation project with the forensics department, reached 96.65% precision and a 0.933 macro F1 score on unseen test data.</p>
-          <p>My path into technology has made me persistent, resourceful, and deliberate about the work I produce. I am looking for an early-career opportunity where I can contribute reliable software, pay close attention to quality and performance, and continue learning from an experienced engineering team.</p>
-          <p class="cover-letter-signature">Joe Al Sokhen</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="shell contact-grid">
-        <div>
-          <p class="section-index">05 / Contact</p>
-          <h2 id="contact-title">Let's work together.</h2>
-          <p>I'm interested in full-stack, mobile, backend and applied AI roles.</p>
-        </div>
-        <div class="contact-actions">
-          <a href="mailto:joe.alsokhen@gmail.com">
-            <span>Email</span>
-            <strong>joe.alsokhen@gmail.com</strong>
-          </a>
-          <div class="contact-method">
-            <span>Phone</span>
-            <strong>Available on request</strong>
-            <small>Email me to arrange a call.</small>
-          </div>
-          <a href="https://www.linkedin.com/in/joesokhen" target="_blank" rel="noopener noreferrer">
-            <span>LinkedIn</span>
-            <strong>linkedin.com/in/joesokhen</strong>
-          </a>
-          <a href="https://github.com/joesokhen" target="_blank" rel="noopener noreferrer">
-            <span>GitHub</span>
-            <strong>github.com/joesokhen</strong>
-          </a>
-          <a href="https://l2ita.com/" target="_blank" rel="noopener noreferrer">
-            <span>Additional apps</span>
-            <strong>l2ita.com</strong>
-          </a>
-          <a href="assets/Joe_Al_Sokhen_CV.pdf" download>
-            <span>Resume</span>
-            <strong>Download CV</strong>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <p>&copy; <span data-year>2026</span> Joe Al Sokhen</p>
-      <p>Beirut, Lebanon</p>
-    </div>
-  </footer>
-
-  <a class="back-to-top" href="#top" data-back-to-top aria-label="Back to top">Top</a>
-
-  <script src="assets/js/main.js" defer></script>
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <ul class="rows">
+          <li class="row"><a href="mailto:joe.alsokhen@gmail.com"><span class="name">Email</span><span class="desc">, joe.alsokhen@gmail.com</span></a><span class="meta"></span></li>
+          <li class="row"><a href="https://www.linkedin.com/in/joesokhen" target="_blank" rel="noopener noreferrer"><span class="name">LinkedIn</span><span class="desc">, in/joesokhen</span></a><span class="meta"></span></li>
+          <li class="row"><a href="https://github.com/joesokhen" target="_blank" rel="noopener noreferrer"><span class="name">GitHub</span><span class="desc">, joesokhen</span></a><span class="meta"></span></li>
+          <li class="row"><a href="https://l2ita.com/" target="_blank" rel="noopener noreferrer"><span class="name">More apps</span><span class="desc">, l2ita.com</span></a><span class="meta"></span></li>
+          <li class="row"><a href="assets/Joe_Al_Sokhen_CV.pdf" download><span class="name">CV</span><span class="desc">, PDF</span></a><span class="meta"></span></li>
+        </ul>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
