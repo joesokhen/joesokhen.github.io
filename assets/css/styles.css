@@ -568,21 +568,21 @@ details[open] > summary::before {
   }
 }
 
-/* Contents island: a floating pill at the bottom with a reading-progress
+/* Contents island: a floating pill at the bottom right with a reading-progress
    ring and the current section's name. It opens a list of sections. */
 
+/* Lines up with the right edge of the page's content column. */
 .island {
   position: fixed;
-  left: 50%;
+  right: max(1.5rem, calc((100vw - 50rem) / 2 + 1.5rem));
   bottom: 1.5rem;
   z-index: 10;
-  transform: translateX(-50%);
   transition: opacity 200ms ease, transform 200ms ease;
 }
 
 .island.is-hidden {
   opacity: 0;
-  transform: translate(-50%, 0.5rem);
+  transform: translateY(0.5rem);
   pointer-events: none;
 }
 
@@ -628,13 +628,12 @@ details[open] > summary::before {
 
 .island-list {
   position: absolute;
-  left: 50%;
+  right: 0;
   bottom: calc(100% + 0.5rem);
   min-width: 12rem;
   margin: 0;
   padding: 0.375rem;
   list-style: none;
-  transform: translateX(-50%);
   background: var(--bg);
   border: 1px solid var(--line);
   border-radius: 1rem;
