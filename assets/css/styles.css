@@ -571,10 +571,11 @@ details[open] > summary::before {
 /* Contents island: a floating pill at the bottom right with a reading-progress
    ring and the current section's name. It opens a list of sections. */
 
-/* Lines up with the right edge of the page's content column. */
+/* Sits in the empty margin right of the text, so it never covers it.
+   Where that margin is too narrow for the label, only the ring shows. */
 .island {
   position: fixed;
-  right: max(1.5rem, calc((100vw - 50rem) / 2 + 1.5rem));
+  left: calc(50% + 24.25rem);
   bottom: 1.5rem;
   z-index: 10;
   transition: opacity 200ms ease, transform 200ms ease;
@@ -656,6 +657,38 @@ details[open] > summary::before {
 
 .island-list a[aria-current="true"] {
   color: var(--text);
+}
+
+/* Ring only: a round 44 px button, the label kept for screen readers. */
+@media (max-width: 72rem) {
+  .island-button {
+    justify-content: center;
+    width: 2.75rem;
+    padding: 0;
+  }
+
+  .island-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .meter {
+    width: 1.125rem;
+    height: 1.125rem;
+  }
+}
+
+/* Too narrow for a margin (phones): the ring sits in the corner. */
+@media (max-width: 55.5rem) {
+  .island {
+    left: auto;
+    right: 0.75rem;
+    bottom: 1rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
