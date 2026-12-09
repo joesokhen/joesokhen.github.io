@@ -8,6 +8,7 @@ The site is plain HTML, CSS, and JavaScript, so there is no build step or packag
 - `letter.html` for my open letter
 - `assets/css/styles.css` for the design
 - `assets/js/theme.js` for the light, dark and system theme switcher in the footer
+- `assets/js/side-nav.js` for the letter page's side column, where my name turns into a back arrow on scroll
 - `assets/Joe_Al_Sokhen_CV.pdf` for the public CV
 - `assets/Joe_Al_Sokhen_Open_Letter.pdf` for the letter as a PDF, printed from `letter.html` with Chrome; reprint it when the letter changes
 

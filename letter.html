@@ -13,14 +13,18 @@
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/theme.js" defer></script>
+  <script src="assets/js/side-nav.js" defer></script>
 </head>
 
 <body>
-  <div class="page">
-    <header class="masthead">
-      <a class="home" href="./">Joe Al Sokhen</a>
-      <img class="portrait" src="assets/images/pp.jpeg" alt="" width="800" height="800">
-    </header>
+  <div class="side-sentinel" data-side-sentinel></div>
+  <div class="subpage">
+    <nav class="side" aria-label="Site" data-side>
+      <a class="side-link" href="./" aria-label="Joe Al Sokhen, back to the main page">
+        <span class="side-name">Joe Al Sokhen</span>
+        <svg class="side-back" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+      </a>
+    </nav>
 
     <main class="letter">
       <div class="letter-head">
@@ -36,7 +40,6 @@
     </main>
 
     <footer class="footer no-print">
-      <p><a href="./">Back to the main page</a></p>
       <div class="theme-switch no-print" role="group" aria-label="Colour theme" data-theme-switch hidden>
         <button type="button" value="system" aria-label="Match system theme" title="System"><svg aria-hidden="true" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></button>
         <button type="button" value="light" aria-label="Light theme" title="Light"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
