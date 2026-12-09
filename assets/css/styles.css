@@ -416,6 +416,20 @@ details[open] > summary::before {
   stroke: var(--text);
 }
 
+/* Slim reading ring: appears beside the back arrow once the page scrolls. */
+.side-meter {
+  position: absolute;
+  left: 2.25rem;
+  top: 50%;
+  margin-top: -0.5rem;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+.side.is-scrolled .side-meter {
+  opacity: 1;
+}
+
 /* Marks the first 40 px of the page; the arrow shows once it scrolls away. */
 .side-sentinel {
   position: absolute;
@@ -428,7 +442,8 @@ details[open] > summary::before {
 
 @media (prefers-reduced-motion: reduce) {
   .side-name,
-  .side-back {
+  .side-back,
+  .side-meter {
     transition: none;
   }
 }
@@ -530,6 +545,11 @@ details[open] > summary::before {
     padding: 0.5rem 1.5rem;
     background: var(--bg);
     border-bottom: 1px solid var(--line);
+  }
+
+  .side-meter {
+    left: auto;
+    right: 1.5rem;
   }
 }
 
@@ -722,7 +742,8 @@ details[open] > summary::before {
     border-bottom: 1px solid var(--line);
   }
 
-  .side-back {
+  .side-back,
+  .side-meter {
     display: none;
   }
 }
