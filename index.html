@@ -26,6 +26,7 @@
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/theme.js" defer></script>
+  <script src="assets/js/island.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -314,6 +315,14 @@
         </ul>
       </section>
     </main>
+
+    <nav class="island no-print is-hidden" aria-label="Contents" data-island hidden>
+      <ul class="island-list" id="island-list" data-island-list hidden></ul>
+      <button class="island-button" type="button" aria-expanded="false" aria-controls="island-list" data-island-button>
+        <svg class="meter" viewBox="0 0 16 16" aria-hidden="true"><circle class="meter-track" cx="8" cy="8" r="6"/><circle class="meter-fill" cx="8" cy="8" r="6" pathLength="1" data-island-meter/></svg>
+        <span class="island-label" data-island-label></span>
+      </button>
+    </nav>
 
     <footer class="footer">
       <p>© 2026 Joe Al Sokhen</p>
