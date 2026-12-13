@@ -130,11 +130,11 @@
               <details class="row">
                 <summary><span><span class="name">Filit</span><span class="desc">, one CV with tailored Word and PDF exports for each role</span></span><span class="meta">Live</span></summary>
                 <div class="detail">
-                  <p>I built an editor that lets applicants maintain one CV, tag lines and reorder sections by role, then export a tailored Word document or PDF for each job.</p>
+                  <p>I built and deployed a CV editor that lets applicants update a project once, choose which details each employer sees and reorder sections for each role. Each version exports to Word or PDF.</p>
                   <dl class="facts">
-                    <div><dt>PDF export</dt><dd>I built a C# exporter that embeds searchable text and tags lines in reading order.</dd></div>
-                    <div><dt>Accounts and hosting</dt><dd>Sign-up with email confirmation and password reset, sent through Amazon SES. Runs on an AWS EC2 server behind Nginx with HTTPS, keeps a daily database backup, and checks each new release before switching to it, rolling back if it fails.</dd></div>
-                    <div><dt>Import and sync</dt><dd>Imports an existing CV from Word, PDF or text, and saves each edit to the server, refusing to overwrite a newer change made on another device.</dd></div>
+                    <div><dt>PDF export</dt><dd>I built a C# exporter that produces searchable text and tags each line in reading order.</dd></div>
+                    <div><dt>Accounts and hosting</dt><dd>I deployed Filit on AWS EC2 behind Nginx with HTTPS. Amazon SES delivers verification and password reset emails. Daily backups protect the database, and a failed application health check triggers a rollback.</dd></div>
+                    <div><dt>Import and sync</dt><dd>Users can import Word, PDF or text files. If two devices edit the same CV, the server detects conflicting changes so an older copy cannot overwrite newer work.</dd></div>
                   </dl>
                   <p class="stack">C#, ASP.NET Core, EF Core, SQLite, React Native Web, TypeScript, AWS, Amazon SES</p>
                   <p><a href="https://filit.l2ita.com/" target="_blank" rel="noopener noreferrer">Open Filit</a></p>
@@ -143,13 +143,13 @@
             </li>
             <li>
               <details class="row">
-                <summary><span><span class="name">WoCheck</span><span class="desc">, healthcare networking and consultation platform</span></span><span class="meta">Personal</span></summary>
+                <summary><span><span class="name">WoCheck</span><span class="desc">, healthcare consultations and messaging</span></span><span class="meta">React Native, Django</span></summary>
                 <div class="detail">
-                  <p>I built the consultation request interface in React Native and enforced participant permissions and consultation status rules in the Django API.</p>
+                  <p>I built the consultation request interface in React Native and used Django REST Framework to control who could access a consultation and when its status could change.</p>
                   <dl class="facts">
-                    <div><dt>Real time</dt><dd>I used Django Channels and Redis for authenticated WebSocket notifications.</dd></div>
-                    <div><dt>Hard part</dt><dd>Keeping text and image messages in order and synchronizing delivery and read receipts across clients.</dd></div>
-                    <div><dt>AI features</dt><dd>I integrated a TensorFlow/Keras wound-image classifier into the Django API, normalized incoming images and cached the model. I added speech transcription and translation into English using OpenAI Whisper.</dd></div>
+                    <div><dt>Messaging</dt><dd>I used Django Channels and Redis for real-time notifications and kept text and image messages in order across clients.</dd></div>
+                    <div><dt>Delivery status</dt><dd>I synchronized delivery and read receipts so participants could see when a message arrived and when it was read.</dd></div>
+                    <div><dt>Images and speech</dt><dd>I integrated a TensorFlow/Keras wound-image classifier into the consultation API, normalized incoming images and cached the model between requests. I added transcription and translation into English using OpenAI Whisper.</dd></div>
                   </dl>
                   <p class="stack">React Native, Expo, Django REST, PostgreSQL, Redis</p>
                   <p class="note">AI features provide assistance only and do not make medical diagnoses.</p>
@@ -160,9 +160,9 @@
               <details class="row">
                 <summary><span><span class="name">Ntly</span><span class="desc">, encrypted notes for iOS, Android and web</span></span><span class="meta">App Store</span></summary>
                 <div class="detail">
-                  <p>I built a rich-text editor with attachments and an adaptive layout. When a folding phone unfolds, the open note stays visible beside the list.</p>
+                  <p>I built and published an encrypted notes app with React Native and Expo. The rich-text editor adapts to phones, tablets and foldable screens, keeping the current note open as the layout changes.</p>
                   <dl class="facts">
-                    <div><dt>Encryption</dt><dd>Every note is encrypted on the device with SQLCipher on phones and AES-256-GCM in the browser, using keys derived from the password with Argon2id. Optional backup and sync go through the user's own iCloud Drive or Google Drive.</dd></div>
+                    <div><dt>Encryption</dt><dd>I used SQLCipher on mobile and AES-256-GCM with Argon2id-derived keys in the browser. Users can back up and sync notes through their own iCloud Drive or Google Drive.</dd></div>
                     <div><dt>No account</dt><dd>Notes never go to a server I run. A 12-word recovery phrase gets them back if the password is lost.</dd></div>
                     <div><dt>One codebase</dt><dd>On the App Store, on the web at <a href="https://ntly.l2ita.com/" target="_blank" rel="noopener noreferrer">ntly.l2ita.com</a> and as an Android download. I cut the web bundle by 28%.</dd></div>
                   </dl>
@@ -173,13 +173,13 @@
             </li>
             <li>
               <details class="row">
-                <summary><span><span class="name">Releviqa</span><span class="desc">, on-device photo search. A single-term search took 43 ms across 100,000 synthetic records</span></span><span class="meta">App Store</span></summary>
+                <summary><span><span class="name">Releviqa</span><span class="desc">, on-device photo search for iPhone and iPad. Search time fell from about 570 ms to 43 ms in a 100,000-photo benchmark</span></span><span class="meta">App Store</span></summary>
                 <div class="detail">
-                  <p>I built on-device search by subject, text within images and distance from a selected photo. The app groups duplicates and similar shots for review.</p>
+                  <p>I published a native iOS app that lets people find photos by subject, location or words in an image. It uses Apple Vision to recognize text and groups duplicates and similar shots for review.</p>
                   <dl class="facts">
-                    <div><dt>Search</dt><dd>Instead of scanning every photo on each keystroke, I used a SQLite FTS5 index and grouped repeated metadata. In a release build on a Mac with 100,000 synthetic photo records, matching the term “recei” took 43 ms. Scanning the records for one term had taken about 570 ms. Shorter queries still scan stored text.</dd></div>
-                    <div><dt>Launch</dt><dd>On the same size library, loading summaries instead of full records cut the initial data read from 412 ms to 163 ms. This measures the read alone, not total launch time.</dd></div>
-                    <div><dt>Scrolling</dt><dd>On an iPhone 15 Pro Max with 6,138 photos, I paused thumbnail preloading during fast scrolling and reused previews on the way back. Across two recorded runs, the number of cells still blank when they left the screen fell from 3,853 to 707.</dd></div>
+                    <div><dt>Search</dt><dd>I replaced repeated scans with a SQLite FTS5 index and grouped repeated metadata. In a release build with 100,000 synthetic photo records, a single-term search took 43 ms with the index, down from about 570 ms for a scan.</dd></div>
+                    <div><dt>Launch</dt><dd>Loading summaries instead of full records cut the initial data read from 412 ms to 163 ms in the same benchmark.</dd></div>
+                    <div><dt>Scrolling</dt><dd>I paused thumbnail preloading during fast scrolling and reused cached previews. In two runs on an iPhone with 6,138 photos, the number of cells still blank when they left the screen fell from 3,853 to 707, a reduction of about 82%.</dd></div>
                     <div><dt>Privacy</dt><dd>No account and no uploads: all photo analysis runs on the device.</dd></div>
                     <div><dt>Devices</dt><dd>iPhone, iPad and the folding iPhone Duo.</dd></div>
                   </dl>
@@ -192,7 +192,7 @@
               <details class="row">
                 <summary><span><span class="name">Copain</span><span class="desc">, on-device planning assistant. Intent accuracy rose from 37.9% to 87.4%</span></span><span class="meta">In development</span></summary>
                 <div class="detail">
-                  <p>The working core of an app that keeps notes, tasks, calendar and money on one screen and answers as the user types, for example a calendar clash or whether a purchase fits the budget. It runs fully on the device, with no cloud.</p>
+                  <p>I built a planning assistant that checks for calendar conflicts and compares planned purchases with a budget as you type. I integrated a fine-tuned multilingual model using LiteRT so the app can interpret English, French and Arabic offline.</p>
                   <dl class="facts">
                     <div><dt>Training</dt><dd>I fine-tuned Google's EmbeddingGemma in PyTorch to distinguish actions such as checking a calendar conflict and checking whether a purchase fits a budget.</dd></div>
                     <div><dt>Evaluation</dt><dd>I compared the original and fine-tuned models on 1,693 separately written examples after removing overlaps with training data. Both ranked the same actions without app rules. The intended action ranked first on 37.9% of examples before fine-tuning and 87.4% afterward.</dd></div>
@@ -206,10 +206,10 @@
               <details class="row">
                 <summary><span><span class="name">ForenSight</span><span class="desc">, on-device bloodstain pattern classification</span></span><span class="meta">Capstone, team</span></summary>
                 <div class="detail">
-                  <p>Built with the university's forensic department as a decision-support tool. Our team's model reached 96.65% precision and a 0.933 macro F1 score on unseen test data across 7 subclasses.</p>
+                  <p>I worked with my capstone team and the university’s forensic department on a Flutter app that classifies bloodstain patterns on the device.</p>
                   <dl class="facts">
-                    <div><dt>My part</dt><dd>Co-developed camera capture and gallery selection connected to on-device classification, with ranked predictions and low-confidence results flagged for review.</dd></div>
-                    <div><dt>Approach</dt><dd>Bundled versioned TFLite models, runtime tensor inspection, device-local preprocessing and per-class confidence thresholds.</dd></div>
+                    <div><dt>My contribution</dt><dd>I co-developed camera capture and gallery selection, connected both to TensorFlow Lite and displayed ranked predictions with low-confidence results flagged for review.</dd></div>
+                    <div><dt>Evaluation</dt><dd>Our team’s model achieved 96.65% precision and a macro F1 score of 0.933 across seven bloodstain pattern subclasses on unseen test data.</dd></div>
                     <div><dt>Result</dt><dd>Inference in under a second on the device, with no image upload.</dd></div>
                   </dl>
                   <p class="stack">Flutter, Dart, TensorFlow Lite, Vertex AI AutoML, Python</p>
@@ -219,12 +219,12 @@
             </li>
             <li>
               <details class="row">
-                <summary><span><span class="name">Personal Finance Tracker</span><span class="desc">, transaction-focused finance system</span></span><span class="meta">Earlier</span></summary>
+                <summary><span><span class="name">Personal Finance Tracker</span><span class="desc">, edit one recurring transaction or the entire series</span></span><span class="meta">Earlier</span></summary>
                 <div class="detail">
-                  <p>A finance application designed around the difficult parts of recurring records, data consistency and production deployment.</p>
+                  <p>I built a finance tracker that lets users change or delete one recurring transaction without altering the rest of the series.</p>
                   <dl class="facts">
                     <div><dt>Data model</dt><dd>Normalized transactions, budgets, custom categories, recurring groups and generated occurrences.</dd></div>
-                    <div><dt>Hard part</dt><dd>Supporting a single-occurrence change without corrupting its series, alongside one-item versus whole-series deletion.</dd></div>
+                    <div><dt>Recurring transactions</dt><dd>I stored each occurrence separately and linked it to its recurring group so users could also delete the entire series.</dd></div>
                     <div><dt>Deployment</dt><dd>AWS EC2 with Ubuntu, Gunicorn, Nginx, systemd, HTTPS, Route 53, firewall rules and restricted SSH access. Configured security headers and ran ZAP and Nikto scans.</dd></div>
                   </dl>
                   <p class="stack">Django, Python, SQLite, AWS EC2, Nginx</p>
@@ -233,13 +233,13 @@
             </li>
             <li>
               <details class="row">
-                <summary><span><span class="name">Listings and Auctions Platform</span><span class="desc">, fixed-price listings and auctions</span></span><span class="meta">Earlier</span></summary>
+                <summary><span><span class="name">Listings and Auctions Platform</span><span class="desc">, bid validation and real-time auction updates</span></span><span class="meta">Earlier</span></summary>
                 <div class="detail">
-                  <p>A marketplace covering fixed-price listings and auctions, with the backend rules needed to keep bidding and account flows dependable.</p>
+                  <p>I built a marketplace for fixed-price listings and auctions. The API validates bids and enforces ownership and verification rules.</p>
                   <dl class="facts">
                     <div><dt>Implemented</dt><dd>Listings, bids, categories, comments, likes, watchlists, profiles, image uploads, filtering and pagination.</dd></div>
                     <div><dt>Trust layer</dt><dd>JWT authentication, owner and verification-based access, bid validation, rate limiting and hashed verification tokens.</dd></div>
-                    <div><dt>Async work</dt><dd>Celery-powered verification email flows and WebSocket notifications backed by Redis.</dd></div>
+                    <div><dt>Notifications</dt><dd>I moved verification emails to Celery and delivered real-time updates through Redis-backed WebSockets.</dd></div>
                   </dl>
                   <p class="stack">Django REST, React Native, JWT, Celery, WebSockets</p>
                 </div>
@@ -247,9 +247,9 @@
             </li>
             <li>
               <details class="row">
-                <summary><span><span class="name">Waidy</span><span class="desc">, privacy-first local symptom checker</span></span><span class="meta">Earlier</span></summary>
+                <summary><span><span class="name">Waidy</span><span class="desc">, bilingual symptom checker with local processing</span></span><span class="meta">Earlier</span></summary>
                 <div class="detail">
-                  <p>An explainable bilingual assessment flow that keeps structured reasoning and optional AI assistance local.</p>
+                  <p>I built an English and Arabic symptom checker that explains how it scores responses and chooses follow-up questions. Both the structured checks and optional AI assistance run locally.</p>
                   <dl class="facts">
                     <div><dt>Two paths</dt><dd>A curated SQLite-backed ontology and an optional local Ollama-assisted flow, activated only by the user.</dd></div>
                     <div><dt>Knowledge layer</dt><dd>About 1,000 structured condition records, normalized symptom aliases, explanations and translations.</dd></div>
