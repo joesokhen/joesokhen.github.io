@@ -301,6 +301,7 @@ details[open] > summary::before {
   margin-top: 0.25rem;
 }
 
+.letter p a,
 .detail a {
   color: var(--text);
   text-decoration: underline;
